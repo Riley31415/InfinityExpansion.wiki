@@ -1,19 +1,19 @@
 This is a quick guide on how to set up a local host paper server for 1.16 and install plugins on it.
 
-**0. Prerequisites**
+## 0. Prerequisites
 
 Have Java. You probably already do because its needed to run Minecraft.
 
 If you don't, download it here: [Java download](https://java.com/en/download/)
 
-**1. Download stuff**
+## 1. Download stuff
 
 Go to [Paper's download page](https://papermc.io/downloads) and download the latest build. 
 It will look like this in your downloads folder:
 
  ![](https://user-images.githubusercontent.com/69326411/96762988-210a8f00-139f-11eb-94c4-caeb3476a5cc.png)
 
-**2. Run the server to setup**
+## 2. Run the server to setup
 
 Make a new folder for your server to live in:
 
@@ -27,7 +27,7 @@ Double click on the paper jar, it will run and create some files and folders:
 
 ![](https://user-images.githubusercontent.com/69326411/96766121-38964780-13a0-11eb-9be5-54bcc349cd5a.png)
 
-**3. Getting server ready to run**
+## 3. Getting server ready to run
 
 Open eula.txt:
 
@@ -43,7 +43,7 @@ Make sure to save your changes.
 
 If you want open server.properties and edit stuff but that's up to you.
 
-**4. Run server**
+## 4. Run server
 
 Run the paper jar. After a few seconds it will open up a window like this: 
 
@@ -53,16 +53,22 @@ An add more folders and files:
 
 ![](https://user-images.githubusercontent.com/69326411/96767339-0554b800-13a2-11eb-972f-ba5dc41dba7c.png)
 
-**5. Install Slimefun, addons, and other plugins.**
+## 5. Install Slimefun, addons, and other plugins.
 
 First, stop the server by typing stop in the console here then pressing enter: 
 
 ![](https://user-images.githubusercontent.com/69326411/96767673-74321100-13a2-11eb-9957-036c293be017.png)
 
-Next, we will download the latest Slimefun build [here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/master/)
+Next, we will download the latest Slimefun build [here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/master/).
 
-Then CS-CoreLib (required for Slimefun) [here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/CS-CoreLib/master/)
+Then CS-CoreLib (required for Slimefun) [here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/CS-CoreLib/master/).
 
-Then InfinityExpansion (this addon) [here](https://thebusybiscuit.github.io/builds/Mooy1/InfinityExpansion/master/)
+Then InfinityExpansion (this addon) [here](https://thebusybiscuit.github.io/builds/Mooy1/InfinityExpansion/master/).
 
-Then Essentials (an _essential_ plugin for general use) [here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/master/)
+Then Essentials (an _essential_ plugin for general use) [here](https://github.com/EssentialsX/Essentials/releases/), scroll down until you see something like this: 
+
+![](https://user-images.githubusercontent.com/69326411/96768652-aabc5b80-13a3-11eb-8547-3ec2aa6b1ae0.png)
+
+And click on the top one to download it: 
+
+![](https://user-images.githubusercontent.com/69326411/96768707-c0ca1c00-13a3-11eb-80c1-0e16cf17ffa0.png)
