@@ -33,7 +33,7 @@ Open eula.txt:
 
 ![](https://user-images.githubusercontent.com/69326411/96766307-7b581f80-13a0-11eb-8236-b8bd7fe84b0c.png)
 
-Change eula=false to eula=true: 
+Change eula=false to eula=true: (by changing false to true you agree to Minecraft's eula)
 
 ![](https://user-images.githubusercontent.com/69326411/96766379-99be1b00-13a0-11eb-8a3f-6b595d253600.png)
 
@@ -89,7 +89,7 @@ Double click on the paper jar again, it will open this window again:
 
 ![](https://user-images.githubusercontent.com/69326411/96769711-181cbc00-13a5-11eb-8833-3715b2c06967.png)
 
-Open Minecraft, go to multiplayer, and click add server, the ip for your local host is 127.0.0.1: 
+Open Minecraft, go to multiplayer, and click add server, the ip for your local host is always 127.0.0.1: 
 
 ![](https://user-images.githubusercontent.com/69326411/96769924-7053be00-13a5-11eb-9eef-50deb2709b3c.png)
 
