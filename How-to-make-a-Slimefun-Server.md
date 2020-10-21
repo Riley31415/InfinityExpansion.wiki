@@ -72,3 +72,27 @@ Then Essentials (an _essential_ plugin for general use) [here](https://github.co
 And click on the top one to download it: 
 
 ![](https://user-images.githubusercontent.com/69326411/96768707-c0ca1c00-13a3-11eb-80c1-0e16cf17ffa0.png)
+
+Your download folder should have these files: 
+
+![](https://user-images.githubusercontent.com/69326411/96769240-75643d80-13a4-11eb-9402-aaaaa681d991.png)
+
+Move those files into the plugins folder: 
+
+![](https://user-images.githubusercontent.com/69326411/96769348-9f1d6480-13a4-11eb-9fb9-49157495b258.png)
+
+Later, you can look around in that folder to find folders with configs for each plugin but for now we are ready to go.
+
+## 6. Run the server for real
+
+Double click on the paper jar again, it will open this window again: 
+
+![](https://user-images.githubusercontent.com/69326411/96769711-181cbc00-13a5-11eb-8833-3715b2c06967.png)
+
+Open Minecraft, go to multiplayer, and click add server, the ip for your local host is 127.0.0.1: 
+
+![](https://user-images.githubusercontent.com/69326411/96769924-7053be00-13a5-11eb-9eef-50deb2709b3c.png)
+
+Click join server and you are done!
+
+## 7. More stuff
