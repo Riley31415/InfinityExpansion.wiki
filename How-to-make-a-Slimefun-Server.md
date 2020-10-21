@@ -96,3 +96,9 @@ Open Minecraft, go to multiplayer, and click add server, the ip for your local h
 Click join server and you are done!
 
 ## 7. More stuff
+
+You can add more addons or plugins by dropping the jars into the plugins folder. 
+
+For a list of Slimefun addons look [here](https://github.com/Slimefun/Slimefun4/wiki/Addons#official-addons) and [here](https://github.com/Slimefun/Slimefun4/wiki/Addons#third-party-addons)
+
+For a list of plugins look [here](https://www.spigotmc.org/resources/categories/spigot.4/?order=download_count)
