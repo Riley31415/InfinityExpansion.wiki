@@ -91,7 +91,7 @@ Double click on the paper jar again, it will open this window again:
 
 Open Minecraft, go to multiplayer, and click add server, the ip for your local host is 'localhost': 
 
-![](https://user-images.githubusercontent.com/69326411/96769924-7053be00-13a5-11eb-9eef-50deb2709b3c.png)
+![](https://user-images.githubusercontent.com/69326411/103496408-ba283e00-4e03-11eb-8243-8c1efc684104.png)
 
 Click join server and you are done!
 
