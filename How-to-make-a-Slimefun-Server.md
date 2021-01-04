@@ -89,7 +89,7 @@ Double click on the paper jar again, it will open this window again:
 
 ![](https://user-images.githubusercontent.com/69326411/96769711-181cbc00-13a5-11eb-8833-3715b2c06967.png)
 
-Open Minecraft, go to multiplayer, and click add server, the ip for your local host is always 127.0.0.1: 
+Open Minecraft, go to multiplayer, and click add server, the ip for your local host is 'localhost': 
 
 ![](https://user-images.githubusercontent.com/69326411/96769924-7053be00-13a5-11eb-9eef-50deb2709b3c.png)
 
