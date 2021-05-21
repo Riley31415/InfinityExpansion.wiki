@@ -61,8 +61,6 @@ First, stop the server by typing stop in the console here then pressing enter:
 
 Next, we will download the latest Slimefun build [here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/Slimefun4/master/).
 
-Then CS-CoreLib (required for Slimefun) [here](https://thebusybiscuit.github.io/builds/TheBusyBiscuit/CS-CoreLib/master/).
-
 Then InfinityExpansion (this addon) [here](https://thebusybiscuit.github.io/builds/Mooy1/InfinityExpansion/master/).
 
 Then Essentials (an _essential_ plugin for general use) [here](https://github.com/EssentialsX/Essentials/releases/), scroll down until you see something like this: 
@@ -73,11 +71,11 @@ And click on the top one to download it:
 
 ![](https://user-images.githubusercontent.com/69326411/96768707-c0ca1c00-13a3-11eb-80c1-0e16cf17ffa0.png)
 
-Your download folder should have these files: 
+Your download folder should have these files (Do not get CS-CoreLib Anymore!): 
 
 ![](https://user-images.githubusercontent.com/69326411/96769240-75643d80-13a4-11eb-9402-aaaaa681d991.png)
 
-Move those files into the plugins folder: 
+Move those files into the plugins folder (Do not get CS-CoreLib Anymore!): 
 
 ![](https://user-images.githubusercontent.com/69326411/96769348-9f1d6480-13a4-11eb-9fb9-49157495b258.png)
 
